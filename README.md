@@ -1,73 +1,40 @@
-# Welcome to your Lovable project
+# Taizo VideoAI
+> **An AI Short Video Generator & Auto Scheduler**
 
-## Project info
+A comprehensive SaaS platform that uses AI to automatically generate short-form videos (for TikTok, Instagram Reels, YouTube Shorts, LinkedIn, etc.) from text prompts, blogs, tweets, or scripts. The platform also auto-schedules and publishes videos across social media platforms.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+The goal is to help content creators, marketers, startups, and agencies scale short-form content creation automatically.
 
-## How can I edit this code?
+## 🚀 Key Features
 
-There are several ways of editing your application.
+*   **Text → Short Video:** Generate 9:16, 1:1, or 16:9 vertical/short videos from text, urls, or tweets.
+*   **AI Voiceover & Avatars:** Human-like TTS and customized AI avatars.
+*   **Auto B-Roll & Music:** Context-aware background stock footage and AI-generated music.
+*   **Captions & Subtitles:** Word-by-word dynamic, styled captions.
+*   **Multi-Platform Auto Scheduler:** Drag-and-drop calendar scheduling for TikTok, Reels, YouTube Shorts, and X.
+*   **Comprehensive Analytics:** Track engagement and get AI growth insights.
 
-**Use Lovable**
+## 🏗️ Architecture Stack (2026 Target)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+*   **Frontend:** Next.js 15, React 19, Tailwind CSS v4, Framer Motion
+*   **Backend:** Python FastAPI / Node.js (NestJS)
+*   **Database:** PostgreSQL 16 (UUIDv7, partitioned analytics), Redis 7
+*   **AI Pipeline:** OpenAI GPT-4o, ElevenLabs TTS, Runway Gen-3/Sora, OpenAI Whisper
+*   **Infrastructure:** AWS ECS / Fly.io, Cloudflare R2, distributed Token Buckets for AI rate limiting
 
-Changes made via Lovable will be committed automatically to this repo.
+## 📖 Complete SaaS Blueprint
+For the full system architecture, database schema, AI pipeline, pricing details, and API design, see the complete technical blueprint document included in this repository.
 
-**Use your preferred IDE**
+## 🛠️ Local Development
+Currently set up with a Vite/React frontend stub.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+```bash
+# Install dependencies
+npm install
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Run the dev server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## 📄 License
+MIT License
